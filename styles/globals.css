@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Prata&family=Inter:wght@400;600&display=swap');
+
+:root {
+  /* Tus variables OKLCH */
+  --background: oklch(1.0000 0 0);
+  --foreground: oklch(0.2079 0.0399 265.7275);
+  --card: oklch(1.0000 0 0);
+  --primary: oklch(0.6242 0.0859 232.1578);
+  --primary-foreground: oklch(1.0000 0 0);
+  --muted-foreground: oklch(0.5547 0.0407 257.4404);
+  --border: oklch(0.9290 0.0126 255.5317);
+  
+  /* Tus Tipografías */
+  --font-serif: 'Prata', serif;
+  --font-sans: 'Inter', sans-serif;
+}
+
+/* Aplicación automática */
+body {
+  font-family: var(--font-sans);
+  background-color: var(--background);
+  color: var(--foreground);
+  margin: 0;
+}
+
+h1, h2, h3, .font-serif {
+  font-family: var(--font-serif);
+  font-weight: 400;
+}
